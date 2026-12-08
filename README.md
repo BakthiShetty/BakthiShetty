@@ -37,6 +37,7 @@ I’m interested in building reliable software, understanding how systems work e
 ## 🚀 Featured Projects
 
 ### [ReConX – Construction Waste Exchange Platform](https://github.com/BakthiShetty/Construction_waste_management)
+
 A web platform that connects construction material donors with receivers, enabling material listings and quantity-based requests.
 
 - **Frontend:** Angular, TypeScript, Angular Material
@@ -44,21 +45,30 @@ A web platform that connects construction material donors with receivers, enabli
 - **Database:** SQL Server, Entity Framework Core
 - **Other:** JWT Authentication, SignalR
 
+### [CQRS Todo Application](https://github.com/BakthiShetty/Todo-application)
+
+A task management REST API built using the CQRS pattern to separate command and query operations.
+
+- **Backend:** ASP.NET Core Web API, C#
+- **Architecture:** CQRS, MediatR, Clean Architecture
+- **Database:** SQL Server, Entity Framework Core
+
+### [IoT Smart Ecosystem Monitoring](https://github.com/BakthiShetty/eco-system-monitoring)
+
+An IoT-based household monitoring project using ESP32 and sensors to monitor energy usage and environmental conditions.
+
+- **Hardware:** ESP32, Current Sensors, ADS1115
+- **Software:** Flask, Google Sheets
+- **Other:** Relay-based control and data monitoring
 
 ### [HealthPro – Personalized Health and Wellness Platform](https://github.com/BakthiShetty/personalised-health-and-wellness-platform)
+
 A health and wellness application for tracking health metrics, goals, meals, recommendations, and reports.
 
 - **Frontend:** React
 - **Backend:** Flask
 - **Database:** MySQL
 - **Other:** Chart.js, Flask-SocketIO
-
-### [IoT Smart Ecosystem Monitoring](https://github.com/BakthiShetty/eco-system-monitoring)
-An IoT-based household monitoring project using ESP32 and sensors to monitor energy usage and environmental conditions.
-
-- **Hardware:** ESP32, current sensors, ADS1115
-- **Software:** Flask, Google Sheets
-- **Other:** Relay-based control and data monitoring
 
 ## 🎓 Education
 
