@@ -94,21 +94,7 @@ A task management REST API demonstrating CQRS architecture and separation of com
 
 ---
 
-### 03. IoT Smart Ecosystem Monitoring
-
-An IoT-based household monitoring project using ESP32 and sensors to monitor energy usage and environmental conditions.
-
-| Technology | Stack                                   |
-| ---------- | --------------------------------------- |
-| Hardware   | ESP32, Current Sensors, ADS1115         |
-| Software   | Flask, Google Sheets                    |
-| Other      | Relay-based control and data monitoring |
-
-🔗 [View Repository](https://github.com/BakthiShetty/eco-system-monitoring)
-
----
-
-### 04. HealthPro – Personalized Health and Wellness Platform
+### 03. HealthPro – Personalized Health and Wellness Platform
 
 A web application for tracking health metrics, goals, meals, recommendations, and reports.
 
@@ -120,6 +106,20 @@ A web application for tracking health metrics, goals, meals, recommendations, an
 | Other      | Chart.js, Flask-SocketIO |
 
 🔗 [View Repository](https://github.com/BakthiShetty/personalised-health-and-wellness-platform)
+
+---
+
+### 04. IoT Smart Ecosystem Monitoring
+
+An IoT-based household monitoring project using ESP32 and sensors to monitor energy usage and environmental conditions.
+
+| Technology | Stack                                   |
+| ---------- | --------------------------------------- |
+| Hardware   | ESP32, Current Sensors, ADS1115         |
+| Software   | Flask, Google Sheets                    |
+| Other      | Relay-based control and data monitoring |
+
+🔗 [View Repository](https://github.com/BakthiShetty/eco-system-monitoring)
 
 ---
 
