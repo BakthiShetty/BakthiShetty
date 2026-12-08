@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="Bakthi Shetty - Developer Banner">
+  <img src="Building, Learning, Growing Developer Banner.png" width="100%" alt="Bakthi Shetty - Developer Banner">
 </p>
 # Hi, I'm Bakthi Shetty 👋
 
