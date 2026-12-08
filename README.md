@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Bakthi Shetty - Developer Banner">
+</p>
 # Hi, I'm Bakthi Shetty 👋
 
 **Software Developer | .NET | React | Full-Stack Development**
