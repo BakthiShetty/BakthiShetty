@@ -1,14 +1,22 @@
-&#x20;\<p align="center">
-&#x20; \<img src="Building, Learning, Growing Developer Banner.png" width="100%" alt="Bakthi Shetty Developer Banner"/>
-\</p>
+<p align="center">
+  <img src="Building%2C%20Learning%2C%20Growing%20Developer%20Banner.png"
+       width="100%"
+       alt="Bakthi Shetty Developer Banner"/>
+</p>
 
-\<h1 align="center">Hi, I'm Bakthi Shetty 👋\</h1>
+<h1 align="center">Hi, I'm Bakthi Shetty 👋</h1>
 
-\<h3 align="center">Software Developer | .NET | React | Full-Stack Development\</h3>
+<h3 align="center">Software Developer | .NET | React | Full-Stack Development</h3>
 
-\<p align="center">   Building reliable applications, solving problems, and continuously learning. \</p>
+<p align="center">
+  Building reliable applications, solving problems, and continuously learning.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Experience-1.5%2B%20Years-1D4ED8?style=flat-square](https://img.shields.io/badge/Experience-1.5%2B%20Years-1D4ED8?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Focus-Full--Stack%20Development-2563EB?style=flat-square](https://img.shields.io/badge/Focus-Full--Stack%20Development-2563EB?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Currently_Working_With-.NET%20%7C%20React-1E40AF?style=flat-square](https://img.shields.io/badge/Currently_Working_With-.NET%20%7C%20React-1E40AF?style=flat-square)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-1.5%2B%20Years-1D4ED8?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Currently_Working_With-.NET%20%7C%20React-1E40AF?style=flat-square"/>
+</p>
 
 ---
 
@@ -125,12 +133,12 @@ NMAM Institute of Technology | 2025
 
 ## 📫 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/BakthiShetty](https://github.com/BakthiShetty)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-BakthiShetty-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-BakthiShetty-181717?style=for-the-badge\&logo=github)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/BakthiShetty">
+    <img src="https://img.shields.io/badge/GitHub-BakthiShetty-181717?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<i>Always learning. Always building. Always improving.\</i>
-\</p>
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i>
+</p>
